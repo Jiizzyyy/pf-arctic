@@ -1,0 +1,42 @@
+NAUFAL KADHAFI
+Android Developer
+Email: kadhafinaufal2@gmail.com
+Phone: +62813-3379-3691
+Location: Nganjuk, Indonesia
+
+ABOUT
+Bachelor of Applied Informatics graduate with experience in Android Development, mobile UI/UX design, and multiplatform application development. Experienced in building mobile applications from user needs research, UI/UX design, frontend implementation, backend integration, and project completion.
+
+EDUCATION
+Politeknik Negeri Jember
+Bachelor of Applied Informatics Engineering, 2021 - 2025
+GPA: 3.81 / 4.00
+
+SMAN 1 Kertosono
+MIPA, 2018 - 2021
+
+SELECTED PROJECTS
+CaloryApp — Mobile calorie detection application
+Kotlin, Jetpack Compose, Python, Figma, GitHub
+
+AttendRight — Mobile attendance application
+Kotlin, Jetpack Compose, XML, Figma, GitHub
+
+IntravelEase — KMIPN V tourism mobile application
+Flutter, Dart, REST API PHP, MySQL, Figma
+
+E-Clinic — Mobile clinic queue application
+Flutter, Dart, REST API PHP, MySQL
+
+Acompstore — Mobile app for electronics MSME
+Java, REST API PHP, MySQL, GitHub
+
+AWARDS & CERTIFICATIONS
+Juara III Kategori Aplikasi Terbaik — TIF Exhibition Politeknik Negeri Jember
+Juara Harapan — KMIPN V Cipta Inovasi
+Web Developer Certification — Politeknik Negeri Jember
+Dicoding — Pemrograman dengan Dart
+Dicoding — Membuat Aplikasi Flutter
+
+TECHNICAL SKILLS
+Kotlin, Jetpack Compose, Flutter, Dart, Java, XML, Python, PHP, MySQL, Figma, GitHub, C++

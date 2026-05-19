@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#10100F"/>
+  <circle cx="930" cy="120" r="260" fill="#B45CFF" fill-opacity="0.22"/>
+  <circle cx="180" cy="430" r="250" fill="#FF784F" fill-opacity="0.18"/>
+  <rect x="78" y="76" width="1044" height="478" rx="42" fill="#171716" stroke="rgba(255,255,255,0.12)"/>
+  <text x="118" y="170" fill="#FF784F" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="8">PORTFOLIO</text>
+  <text x="118" y="285" fill="#FBFAF6" font-family="Inter, Arial, sans-serif" font-size="74" font-weight="900" letter-spacing="-4">Naufal Kadhafi</text>
+  <text x="118" y="355" fill="#AAA7A0" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="700">Android Developer</text>
+  <text x="118" y="430" fill="#FBFAF6" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="600">Kotlin • Jetpack Compose • Flutter • UI/UX</text>
+  <rect x="118" y="470" width="300" height="54" rx="27" fill="#FBFAF6"/>
+  <text x="148" y="506" fill="#10100F" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">View Portfolio</text>
+  <rect x="842" y="168" width="190" height="294" rx="42" fill="#242320" stroke="rgba(255,255,255,0.2)" stroke-width="10"/>
+  <rect x="901" y="196" width="72" height="8" rx="4" fill="#FBFAF6" fill-opacity="0.6"/>
+  <path d="M931 338l52-78h-44l18-54-72 92h48l-2 40z" fill="#FF784F"/>
+  <circle cx="937" cy="428" r="12" fill="#FBFAF6" fill-opacity="0.75"/>
+</svg>
