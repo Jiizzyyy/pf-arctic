@@ -409,7 +409,7 @@ const copy = {
 }
 
 function App() {
-  const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'dark')
+  const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'light')
   const [language, setLanguage] = useState(() => localStorage.getItem('language') || 'id')
   const [isSwitching, setIsSwitching] = useState(false)
   const [selectedProject, setSelectedProject] = useState(null)
