@@ -1,12 +1,6 @@
-:root {
-  color-scheme: dark;
-}
+/* Base reset — full styles handled in App.css */
+:root { color-scheme: light dark; }
 
-body {
-  margin: 0;
-  background: #10100f;
-}
+body { margin: 0; }
 
-#root {
-  min-height: 100vh;
-}
+#root { min-height: 100vh; }
